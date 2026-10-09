@@ -36,6 +36,7 @@ sequenceDiagram
     Worker->>Worker: Validate & Parse Data
     Worker->>DB: Atomic Bulk Insert
     DB-->>Worker: Commit OK
+```
 
 ---
 
